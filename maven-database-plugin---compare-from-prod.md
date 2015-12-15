@@ -2,10 +2,12 @@
 The ```database:compare-from-prod``` goal allows to compare the current sql development with a production version after playing ```livraison-sql.txt```.
 
 ### Configuration
-|| Tag || Description 
-| excludeFromComparison | Allows to exclude sql objects
-| tables/table | Table to exclude (name or regular expression)
-| procedures/procedure | Procedure to exclude (name or regular expression)
+<table>
+<tr><th>Tag</th><th>Description</th></tr>
+<tr><td>excludeFromComparison</td><td>Allows to exclude sql objects</td></tr>
+<tr><td>tables/table</td><td>Table to exclude (name or regular expression)</td></tr>
+<tr><td>procedures/procedure</td><td>Procedure to exclude (name or regular expression)</td></tr>
+</table>
 
 ### Examples
 ```xml
